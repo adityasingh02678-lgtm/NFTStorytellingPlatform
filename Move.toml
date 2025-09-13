@@ -1,0 +1,15 @@
+[package]
+name = "NFTStorytellingPlatform"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule="0x461afeb9b5420fa9c4a0598c63f0cd11fda25d5b49a4810789e2f698d32ca9d5"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
